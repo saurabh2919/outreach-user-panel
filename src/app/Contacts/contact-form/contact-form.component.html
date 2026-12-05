@@ -26,6 +26,7 @@
                 <span *ngIf="phoneNumber?.errors?.['required']">Phone number is required.</span>
                 <span *ngIf="phoneNumber?.errors?.['pattern']">Phone number must contain only digits.</span>
                 <span *ngIf="phoneNumber?.errors?.['minlength']">Phone number must be at least 10 digits.</span>
+                <span *ngIf="phoneNumber?.errors?.['maxlength']">Enter Valid Phone Number.</span>
             </small>
         </div>
     </div>
